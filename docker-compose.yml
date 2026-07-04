@@ -1,0 +1,20 @@
+services:
+  frontend-react-vite:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: Frontend-React-Vite
+    ports:
+      - "5173:5173"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    restart: unless-stopped
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

@@ -27,7 +27,7 @@ Open http://localhost:5173
 
 | Variable | Description | Default |
 |---|---|---|
-| `VITE_API_URL` | Base URL of the Spring Boot backend (no trailing slash, no `/api/v1`) | `http://localhost:8080` |
+| `VITE_API_URL` | Base URL of the Spring Boot backend (no trailing slash, no `/api/v1`) | `http://localhost:8088` |
 
 ## Available scripts
 

@@ -89,6 +89,7 @@ function ProfileForm({ onSaved }: { onSaved: () => Promise<void> }) {
       phoneNumber: user?.phoneNumber ?? '',
       city: user?.city ?? '',
       country: user?.country ?? '',
+      gender: user?.gender ?? '',
     },
   });
 
@@ -145,6 +146,11 @@ function ProfileForm({ onSaved }: { onSaved: () => Promise<void> }) {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <TextField label="City" error={errors.city?.message} {...register('city')} />
           <TextField label="Country" error={errors.country?.message} {...register('country')} />
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <TextField label="Gender" error={errors.gender?.message} {...register('gender')} />
+          {/* <TextField label="Country" error={errors.country?.message} {...register('country')} /> */}
         </div>
 
         <div className="flex justify-end">
